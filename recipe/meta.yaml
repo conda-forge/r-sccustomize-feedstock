@@ -3,7 +3,7 @@
 
 package:
   name: r-sccustomize
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d465eb77bb197b921829b243f8d762d2e4fd6fdefd42e63c1436b981c4108188
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
